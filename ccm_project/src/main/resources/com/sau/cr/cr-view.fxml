@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+
+<TabPane prefHeight="450.0" prefWidth="650.0" tabClosingPolicy="UNAVAILABLE" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+    <tabs>
+
+        <Tab text="Student">
+            <content>
+                <fx:include source="StudentView.fxml" />
+            </content>
+        </Tab>
+
+        <Tab text="Computer">
+            <content>
+                <fx:include source="ComputerView.fxml" />
+            </content>
+        </Tab>
+
+        <Tab text="Reservation">
+            <content>
+                <fx:include source="reservation.fxml" />
+            </content>
+        </Tab>
+
+    </tabs>
+</TabPane>
